@@ -1,7 +1,7 @@
 # Hi, I'm Brandon Williams
 
 **AI Automation Specialist** | Workflow Automation, RPA, and LLM Integration | U.S. Navy Veteran
-Based in Brunswick, OH
+Based in Brunswick, OH | [LinkedIn](https://www.linkedin.com/in/brandon-c-williams-180-me)
 
 I build automations that take repetitive manual work off people's plates. I connect apps through APIs and webhooks, use AI to read, score, and summarize information, and add checks so a human reviews anything the AI isn't sure about.
 
